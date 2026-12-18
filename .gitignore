@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.mmap
+*.npz
+.DS_Store
+.env
+wandb/
+runs/
